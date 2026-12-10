@@ -1,20 +1,20 @@
 {
-  "name": "jetsocket",
-  "package": "jetsocket",
-  "version": "1.0.0",
-  "title": "مكتبة jetsocket للغة APL",
-  "description": "مكتبة jetsocket للغة APL. كلمات عربية للغة APL تلف حزمة jetsocket.",
-  "entry": "jetsocket_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jetsocket"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jetsocket"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jetsocket"
+ "name": "jetsocket",
+ "package": "jetsocket",
+ "version": "1.0.0",
+ "title": "مكتبة jetsocket للغة APL",
+ "description": "اتصالات WebSocket موثوقة بأسماء عربية: رموز الإغلاق وإطارات النص.",
+ "entry": "jetsocket_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jetsocket"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jetsocket"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jetsocket"
 }
